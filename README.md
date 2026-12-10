@@ -1,26 +1,37 @@
 # Machhar Blaster
 
-A free, endless one-touch web game. Sharma Ji just wants to sleep. Keep the mosquitoes off him.
+**▶ Play now: https://rajveer2009.github.io/Macchar-Blaster/**
 
-**Play:** https://rajveer2009.github.io/a-game/ (live once GitHub Pages is switched on, see below)
+Sharma Ji just wants to sleep, and the mosquitoes won't let him. Grab his zapper and keep them off.
+A free, endless one-touch game that runs in any browser, on phones and computers.
+
+![Machhar Blaster in dark mode and light mode](preview.png)
 
 ## How to play
-- **Hold** the screen (or Space): the aim line sweeps from Sharma Ji's zapper.
-- **Release**: the laser fires. One shot can hit several mosquitoes for a combo.
-- Gold mosquitoes are worth 3. Three bites and the game is over.
-- **Light and dark mode:** follows your device setting. The sun/moon button switches it (moonlit night or afternoon nap) and remembers your choice.
-- P or Esc pauses on a keyboard.
 
-## Put it on GitHub Pages
-1. On GitHub, open the repository's **Settings → Pages**.
-2. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
-3. Pick the branch `claude/optimistic-albattani-oym4qh` and the folder `/ (root)`, then **Save**.
-4. After a minute or two the game is live at https://rajveer2009.github.io/a-game/.
+| | Phone | Computer |
+|---|---|---|
+| Aim (the line sweeps back and forth) | Hold the screen | Hold the mouse button or Space |
+| Fire the laser | Let go | Let go |
+| Pause | ❚❚ button | P or Esc |
 
-This repository is **private**. GitHub Pages only works on private repositories with a paid plan (GitHub Pro or higher).
-On the free plan, first make the repository public: **Settings → General → Danger Zone → Change repository visibility**.
+- One shot can hit several mosquitoes for a combo.
+- Gold mosquitoes are worth 3 points.
+- Three bites and Sharma Ji wakes up: game over. Your best score is saved on your device.
+
+## Light and dark mode
+The game follows your device's theme: a moonlit night in dark mode, a sunny afternoon nap in light mode.
+The sun/moon button on the menu or pause screen switches it and remembers your choice.
+
+## Sound
+Sound starts with your first tap. The speaker button on the menu or pause screen turns it on or off.
+On iPhone the game asks for "playback" audio, so you hear it even with the silent switch on. Like a video,
+it may pause music from other apps while the sound is on. No sound at all? Turn up the media volume.
 
 ## Files
-- `index.html`: the whole game (HTML, CSS and JavaScript, no build step). You can also open it straight in a browser.
-- `preview.png`: the image shown when the link is shared.
+- `index.html`: the whole game (HTML, CSS and JavaScript, no build step). Open it in any browser to play offline.
+- `preview.png`: the picture shown when the link is shared.
 - `.nojekyll`: tells GitHub Pages to serve the files exactly as they are.
+
+GitHub Pages publishes the site from the `claude/optimistic-albattani-oym4qh` branch (root folder).
+Every push to that branch updates the live game within a minute or two.
