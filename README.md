@@ -1,18 +1,26 @@
 # Machhar Blaster
 
-An endless one-touch shooter for Android. Sharma Ji is trying to sleep and the mosquitoes won't let him.
+A free, endless one-touch web game. Sharma Ji just wants to sleep. Keep the mosquitoes off him.
 
-- **Hold** the screen and the aim line sweeps back and forth from his zapper.
-- **Release** to fire the laser. One shot can hit several mosquitoes for a combo.
+**Play:** https://rajveer2009.github.io/a-game/ (live once GitHub Pages is switched on, see below)
+
+## How to play
+- **Hold** the screen (or Space): the aim line sweeps from Sharma Ji's zapper.
+- **Release**: the laser fires. One shot can hit several mosquitoes for a combo.
 - Gold mosquitoes are worth 3. Three bites and the game is over.
+- **Light and dark mode:** follows your device setting. The sun/moon button switches it (moonlit night or afternoon nap) and remembers your choice.
+- P or Esc pauses on a keyboard.
 
-## Get the APK
-Every push runs the **Build Android APK** workflow (GitHub → Actions). Open the latest run and download
-the `MachharBlaster-apk` artifact, unzip it, and install `app-debug.apk` on your phone
-(allow "install unknown apps").
+## Put it on GitHub Pages
+1. On GitHub, open the repository's **Settings → Pages**.
+2. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
+3. Pick the branch `claude/optimistic-albattani-oym4qh` and the folder `/ (root)`, then **Save**.
+4. After a minute or two the game is live at https://rajveer2009.github.io/a-game/.
 
-## Build locally
-Open the folder in Android Studio, or run `gradle :app:assembleDebug` with the Android SDK installed.
+This repository is **private**. GitHub Pages only works on private repositories with a paid plan (GitHub Pro or higher).
+On the free plan, first make the repository public: **Settings → General → Danger Zone → Change repository visibility**.
 
-## Play in a browser
-Open `web/index.html`. The Android app is a fullscreen WebView around that same file.
+## Files
+- `index.html`: the whole game (HTML, CSS and JavaScript, no build step). You can also open it straight in a browser.
+- `preview.png`: the image shown when the link is shared.
+- `.nojekyll`: tells GitHub Pages to serve the files exactly as they are.
